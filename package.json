@@ -11,18 +11,18 @@
 		"type-check": "vue-tsc --build --force"
 	},
 	"dependencies": {
-		"three": "^0.186.1",
-		"vue": "^3.5.44",
-		"vue-i18n": "^11.4.16"
+		"three": "^0.187.0",
+		"vue": "^3.5.47",
+		"vue-i18n": "^11.4.29"
 	},
 	"devDependencies": {
-		"@tsconfig/node24": "^24.0.5",
-		"@types/node": "^26.6.5",
-		"@types/three": "^0.186.0",
-		"@vitejs/plugin-vue": "^6.0.10",
+		"@tsconfig/node24": "^24.0.6",
+		"@types/node": "^26.6.12",
+		"@types/three": "^0.187.0",
+		"@vitejs/plugin-vue": "^6.1.1",
 		"@vue/tsconfig": "^0.9.1",
-		"typescript": "^6.0.3",
-		"vite": "^8.3.5",
-		"vue-tsc": "^3.3.13"
+		"typescript": "^7.0.2",
+		"vite": "^8.4.2",
+		"vue-tsc": "^3.4.1"
 	}
 }
